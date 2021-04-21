@@ -19,7 +19,7 @@
 * [模块切分](https://github.com/2276089666/mall2021)
 * 技术选型
 * 项目架构搭建
-* 编写测试代码
+* [编写测试代码](https://github.com/2276089666/mall2021/blob/main/renren-fast/src/test/java/io/renren/DynamicDataSourceTest.java)
 5.# 编码
 
 6.# 测试
