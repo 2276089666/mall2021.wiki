@@ -17,11 +17,13 @@
 * 某些不追求速度模块采用前后端分离，方便快速开发，其他的模块还是使用模板引擎不分离
 * 对外接口模式RestFul
 * [模块切分](https://github.com/2276089666/mall2021)
-* 技术选型
+* [技术选型](https://spring.io/projects/spring-cloud-alibaba)
 * 项目架构搭建
 * [编写测试代码](https://github.com/2276089666/mall2021/blob/main/renren-fast/src/test/java/io/renren/DynamicDataSourceTest.java)
 5.# 编码
-
+* 编码规范[阿里巴巴开发手册](https://tool.lu/deck/gK/detail?slide=6)
+* 遵循设计模式的7大原则，23种设计模式
+* 尽量面向抽象编程
 6.# 测试
 
 7.# 运维
