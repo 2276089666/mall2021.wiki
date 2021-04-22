@@ -14,7 +14,7 @@
 
 4.# 技术选型和架构设计
 * 编程语言java
-* 某些不追求速度模块采用前后端分离，方便快速开发，其他的模块还是使用模板引擎不分离
+* app模块采用前后端分离，纯网页模块还是使用模板引擎不分离
 * 对外接口模式RestFul
 * [模块切分](https://github.com/2276089666/mall2021)
 * [技术选型](https://spring.io/projects/spring-cloud-alibaba)
