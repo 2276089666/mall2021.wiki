@@ -8,7 +8,7 @@
 3.# 数据库设计
 * 概要设计阶段：绘制数据库的E-R图，确认需求信息的正确性和完整性。
 * 详细设计阶段：将E-R 图转换为多张表，进行逻辑设计，确认各表的主外键，并应用数据库设计的三大范式进行审核。
-* [分库分表](https://swas.console.aliyun.com/?spm=5176.12818093.products-recent.dswas.33ce16d0BjmJO2#/server/73a7d6544db8476789298e7e7243fc1d/cn-beijing/dashboard)，为保证某些业务的高并发，可以使用适当的冗余字段。
+* [分库分表](https://swas.console.aliyun.com/?spm=5176.12818093.products-recent.dswas.33ce16d0BjmJO2#/server/73a7d6544db8476789298e7e7243fc1d/cn-beijing/dashboard)，为保证某些业务的高并发，可以使用适当的冗余字段，抛弃外键。
 * 使用powerDesigner生成概念数据模型和物理数据模型。
 * 生成sql脚本
 
