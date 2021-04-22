@@ -31,5 +31,5 @@
 * 接口测试postmen
 
 7.# 运维
-* 基于docker容器化部署
+* 基于[docker容器化部署](https://github.com/2276089666/mall2021/blob/main/renren-fast/Dockerfile)
 * 基于shell脚本部署
