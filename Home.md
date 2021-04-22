@@ -3,7 +3,7 @@
 * 法律可行性
 * 操作可行性
 
-[2.# 需求分析](https://baike.baidu.com/item/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90/2012709?fr=aladdin)
+2.# 需求分析
 
 3.# 数据库设计
 * 概要设计阶段：绘制数据库的E-R图，确认需求信息的正确性和完整性。
@@ -23,7 +23,7 @@
 
 5.# 编码
 * 编码规范[阿里巴巴开发手册](https://tool.lu/deck/gK/detail?slide=6)
-* 遵循设计模式的7大原则，23种设计模式
+* 遵循[7大原则，和23种设计模式](https://github.com/2276089666/design-mode/tree/master/src/main/java)
 * 尽量面向抽象编程
 
 6.# 测试
